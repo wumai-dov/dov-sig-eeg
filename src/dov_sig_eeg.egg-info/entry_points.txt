@@ -1,0 +1,2 @@
+[console_scripts]
+dov-sig-eeg = dov_sig_eeg.cli:main

@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,13 +8,12 @@ version = "0.1.0"
 description = "Multimodal EEG + ECG epilepsy analysis toolkit: zero-phase denoising, three-stage biomarkers, 154-dim spectral-spatial features and PyTorch seizure detection models"
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = "MIT"
 authors = [{ name = "dov" }]
 keywords = ["EEG", "ECG", "epilepsy", "seizure", "biosignal", "signal-processing", "deep-learning", "pytorch"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Science/Research",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.9",
@@ -23,7 +22,10 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Topic :: Scientific/Engineering :: Medical Science Apps.",
 ]
-dependencies = [
+dependencies = []
+
+[project.optional-dependencies]
+analysis = [
     "numpy>=1.21",
     "scipy>=1.7",
     "h5py>=3.0",
@@ -32,7 +34,6 @@ dependencies = [
     "torch>=1.12",
 ]
 
-[project.optional-dependencies]
 dev = ["pytest>=7.0", "build>=1.0", "twine>=4.0"]
 
 [project.urls]

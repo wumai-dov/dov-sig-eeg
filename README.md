@@ -14,7 +14,13 @@ PyTorch seizure-detection models (EEG-only baseline vs cross-modal gated fusion 
 pip install dov-sig-eeg
 ```
 
-依赖会自动安装:`numpy`、`scipy`、`h5py`、`matplotlib`、`scikit-learn`、`torch`。
+运行前请按本机 CPU / CUDA 环境安装 PyTorch（>=1.12），并安装科学计算依赖：
+
+```bash
+python -m pip install "numpy>=1.21" "scipy>=1.7" "h5py>=3" "matplotlib>=3.4" "scikit-learn>=1.1"
+```
+
+也可用 `python -m pip install "dov-sig-eeg[analysis]"` 一次安装所有运行依赖。默认安装只安装工具包本身。
 
 ## 快速开始 Quick start
 
@@ -22,7 +28,7 @@ pip install dov-sig-eeg
 
 ```bash
 # 真实数据(exam 风格 HDF5:X_eeg / X_ecg / y / patient_id)
-dov-sig-eeg --data exam_data_A.h5 --out-dir outputs --epochs 2
+dov-sig-eeg --data exam_data_A.h5
 
 # 无数据也可体验:内置合成数据演示
 dov-sig-eeg --synthetic --epochs 1
@@ -33,14 +39,12 @@ dov-sig-eeg --synthetic --epochs 1
 ```python
 import dov_sig_eeg as dse
 
-result = dse.run_pipeline(
-    data_path="exam_data_A.h5",   # 或 dataset=my_SignalDataset,或 synthetic=True
-    out_dir="outputs",
-    epochs=2,
-)
+result = dse.run_pipeline(data_path="exam_data_A.h5")
 print(result["metrics"]["EEG+ECG"]["roc_auc"])
 result["figures"]   # 8 张 PNG 的保存路径
 ```
+
+默认输出到当前目录下的 `dov_sig_eeg_outputs/`，包含去噪前后的时域图和功率谱图各两张，以及三阶段指标、混淆矩阵、模型指标对比、ROC 曲线各一张。
 
 ### 分步调用(各模块均可独立使用)
 
@@ -93,7 +97,7 @@ attr eeg_channels  导联名列表
 ## 开发 Development
 
 ```bash
-pip install -e ".[dev]"
+pip install -e ".[analysis,dev]"
 pytest                # 冒烟测试(合成数据,含端到端流水线)
 python -m build       # 构建 sdist + wheel
 twine upload dist/*   # 发布到 PyPI
