@@ -1,0 +1,115 @@
+﻿== STEP 1: pip install build twine ==
+Collecting build
+  Using cached build-1.4.4-py3-none-any.whl (25 kB)
+Collecting twine
+  Using cached twine-6.2.0-py3-none-any.whl (42 kB)
+Requirement already satisfied: importlib-metadata>=4.6 in c:\programdata\anaconda3\lib\site-packages (from build) (4.11.3)
+Requirement already satisfied: colorama in c:\programdata\anaconda3\lib\site-packages (from build) (0.4.5)
+Requirement already satisfied: tomli>=1.1.0 in c:\programdata\anaconda3\lib\site-packages (from build) (2.0.1)
+Collecting packaging>=24.0
+  Using cached packaging-26.3-py3-none-any.whl (129 kB)
+Collecting pyproject_hooks
+  Using cached pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+Collecting id
+  Downloading id-1.6.1-py3-none-any.whl (14 kB)
+Collecting requests-toolbelt!=0.9.0,>=0.8.0
+  Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+     --------------------------------------- 54.5/54.5 KB 44.2 kB/s eta 0:00:00
+Collecting readme-renderer>=35.0
+  Downloading readme_renderer-44.0-py3-none-any.whl (13 kB)
+Requirement already satisfied: urllib3>=1.26.0 in c:\programdata\anaconda3\lib\site-packages (from twine) (1.26.11)
+Collecting rfc3986>=1.4.0
+  Using cached rfc3986-2.0.0-py2.py3-none-any.whl (31 kB)
+Collecting rich>=12.0.0
+  Using cached rich-15.0.0-py3-none-any.whl (310 kB)
+Requirement already satisfied: requests>=2.20 in c:\programdata\anaconda3\lib\site-packages (from twine) (2.28.1)
+Requirement already satisfied: keyring>=21.2.0 in c:\programdata\anaconda3\lib\site-packages (from twine) (23.4.0)
+Requirement already satisfied: zipp>=0.5 in c:\programdata\anaconda3\lib\site-packages (from importlib-metadata>=4.6->build) (3.8.0)
+Requirement already satisfied: pywin32-ctypes!=0.1.0,!=0.1.1 in c:\programdata\anaconda3\lib\site-packages (from keyring>=21.2.0->twine) (0.2.0)
+Collecting nh3>=0.2.14
+  Downloading nh3-0.3.8-cp39-abi3-win_amd64.whl (652 kB)
+     ------------------------------------ 652.7/652.7 KB 250.8 kB/s eta 0:00:00
+Requirement already satisfied: Pygments>=2.5.1 in c:\programdata\anaconda3\lib\site-packages (from readme-renderer>=35.0->twine) (2.11.2)
+Collecting docutils>=0.21.2
+  Downloading docutils-0.23.2-py3-none-any.whl (635 kB)
+     ------------------------------------ 635.1/635.1 KB 333.2 kB/s eta 0:00:00
+Requirement already satisfied: charset-normalizer<3,>=2 in c:\programdata\anaconda3\lib\site-packages (from requests>=2.20->twine) (2.0.4)
+Requirement already satisfied: idna<4,>=2.5 in c:\programdata\anaconda3\lib\site-packages (from requests>=2.20->twine) (3.3)
+Requirement already satisfied: certifi>=2017.4.17 in c:\programdata\anaconda3\lib\site-packages (from requests>=2.20->twine) (2022.9.14)
+Collecting markdown-it-py>=2.2.0
+  Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
+     ---------------------------------------- 87.5/87.5 KB ? eta 0:00:00
+Collecting Pygments>=2.5.1
+  Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+     ---------------------------------------- 1.3/1.3 MB 349.6 kB/s eta 0:00:00
+Collecting id
+  Downloading id-1.5.0-py3-none-any.whl (13 kB)
+Collecting mdurl~=0.1
+  Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Installing collected packages: rfc3986, pyproject_hooks, Pygments, packaging, nh3, mdurl, docutils, requests-toolbelt, readme-renderer, markdown-it-py, id, build, rich, twine
+  Attempting uninstall: Pygments
+    Found existing installation: Pygments 2.11.2
+    Not uninstalling pygments at c:\programdata\anaconda3\lib\site-packages, outside environment D:\Coding\dov-sig-eeg\.venv
+    Can't uninstall 'Pygments'. No files were found to uninstall.
+  Attempting uninstall: packaging
+    Found existing installation: packaging 21.3
+    Not uninstalling packaging at c:\programdata\anaconda3\lib\site-packages, outside environment D:\Coding\dov-sig-eeg\.venv
+    Can't uninstall 'packaging'. No files were found to uninstall.
+  Attempting uninstall: docutils
+    Found existing installation: docutils 0.18.1
+    Not uninstalling docutils at c:\programdata\anaconda3\lib\site-packages, outside environment D:\Coding\dov-sig-eeg\.venv
+    Can't uninstall 'docutils'. No files were found to uninstall.
+python.exe : ERROR: pip's dependency resolver does not currently take into account all the packages that are installed.
+ This behaviour is the source of the following dependency conflicts.
+所在位置 D:\Coding\dov-sig-eeg\_do_all.ps1:10 字符: 1
++ & $py -m pip install --no-input build twine 2>&1 | Out-File $log -App ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR: pip's de...ency conflicts.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+spyder 5.2.2 requires pyqt5<5.13, which is not installed.
+spyder 5.2.2 requires pyqtwebengine<5.13, which is not installed.
+sphinx 5.0.2 requires docutils<0.19,>=0.14, but you have docutils 0.23.2 which is incompatible.
+Successfully installed Pygments-2.21.0 build-1.4.4 docutils-0.23.2 id-1.5.0 markdown-it-py-3.0.0 mdurl-0.1.2 nh3-0.3.8 packaging-26.3 pyproject_hooks-1.3.3 readme-renderer-44.0 requests-toolbelt-1.0.0 rfc3986-2.0.0 rich-15.0.0 twine-6.2.0
+WARNING: You are using pip version 22.0.4; however, version 26.0.1 is available.
+You should consider upgrading via the 'D:\Coding\dov-sig-eeg\.venv\Scripts\python.exe -m pip install --upgrade pip' com
+mand.
+== STEP 2: python -m build --no-isolation ==
+python.exe : * Getting build dependencies for sdist...
+所在位置 D:\Coding\dov-sig-eeg\_do_all.ps1:13 字符: 1
++ & $py -m build --no-isolation 2>&1 | Out-File $log -Append -Encoding  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (* Getting build...es for sdist...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+running egg_info
+creating UNKNOWN.egg-info
+writing manifest file 'UNKNOWN.egg-info\SOURCES.txt'
+writing manifest file 'UNKNOWN.egg-info\SOURCES.txt'
+ERROR Missing dependencies:
+
+	setuptools>=61.0
+== STEP 3: twine check dist/* ==
+ERROR    InvalidDistribution: Cannot find file (or expand pattern): 'dist\*'   
+== STEP 4: verify wheel install in clean venv ==
+python.exe : ERROR: You must give at least one requirement to install (see "pip help install")
+所在位置 D:\Coding\dov-sig-eeg\_do_all.ps1:19 字符: 1
++ & $py -m pip install --no-input --no-deps --force-reinstall (Get-Item ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERROR: You must... help install"):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: You are using pip version 22.0.4; however, version 26.0.1 is available.
+You should consider upgrading via the 'D:\Coding\dov-sig-eeg\.venv\Scripts\python.exe -m pip install --upgrade pip' com
+mand.
+== STEP 5: import + smoke API test (torch-free path) ==
+python.exe : Traceback (most recent call last):
+所在位置 D:\Coding\dov-sig-eeg\_do_all.ps1:22 字符: 1
++ & $py -c "import dov_sig_eeg as dse; print('version', dse.__version__ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'dov_sig_eeg'
+ALL-DONE

@@ -1,0 +1,18 @@
+python: C:\ProgramData\anaconda3\python.exe
+version: 3.9.13 (main, Aug 25 2022, 23:51:50) [MSC v.1916 64 bit (AMD64)]
+[conda envs]
+base: C:\ProgramData\anaconda3\envs
+base: C:\Users\Lenovo\.conda\envs
+[packages in current interpreter]
+numpy==1.21.5
+scipy==1.9.1
+h5py==3.7.0
+matplotlib==3.5.2
+scikit-learn==1.0.2
+torch: NOT_INSTALLED
+build: NOT_INSTALLED
+twine: NOT_INSTALLED
+pytest==7.1.2
+setuptools==63.4.1
+wheel==0.37.1
+pip==22.2.2
